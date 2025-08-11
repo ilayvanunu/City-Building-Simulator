@@ -1,0 +1,20 @@
+# Build artifacts
+bin/
+*.o
+*.out
+*.exe
+
+# OS junk
+.DS_Store
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.suo
+*.user
+*.VC.db
+
+# Build directories
+build/
+cmake-build-*/
